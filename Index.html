@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Divertido</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 80px;
+      transition: background 0.5s;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .shake {
+      animation: shake 0.3s;
+    }
+
+    @keyframes shake {
+      0% { transform: translate(0); }
+      25% { transform: translate(5px); }
+      50% { transform: translate(-5px); }
+      75% { transform: translate(5px); }
+      100% { transform: translate(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 JavaScript Divertido</h1>
+  <button onclick="caos()">Clique sem medo</button>
+  <p id="msg"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
